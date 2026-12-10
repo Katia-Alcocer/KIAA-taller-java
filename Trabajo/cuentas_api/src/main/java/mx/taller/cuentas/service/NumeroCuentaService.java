@@ -2,5 +2,8 @@ package mx.taller.cuentas.service;
 
 public interface NumeroCuentaService {
 
-        String siguiente();
+    /**
+     * Genera el siguiente número de cuenta: 10 dígitos, consecutivo al anterior.
+     */
+    String siguiente();
 }
