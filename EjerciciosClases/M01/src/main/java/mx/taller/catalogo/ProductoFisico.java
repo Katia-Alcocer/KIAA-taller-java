@@ -13,7 +13,7 @@ import java.math.BigDecimal;
  *       Ejemplo: precio base 3000 y 5 kg dan 3000 + 100 = 3100.</li>
  * </ul>
  *
- * <p>Por implementar en la demo: {@link #costoEnvio()} y {@link #precioFinal()}.
+ * <p>El precio final incluye el costo de envío.
  */
 public class ProductoFisico extends Producto implements Enviable {
 
@@ -49,7 +49,7 @@ public class ProductoFisico extends Producto implements Enviable {
      */
     @Override
     public BigDecimal costoEnvio() {
-        throw new UnsupportedOperationException("Por implementar en la demo");
+        return COSTO_BASE_ENVIO.add(COSTO_POR_KG.multiply(pesoKg));
     }
 
     /**

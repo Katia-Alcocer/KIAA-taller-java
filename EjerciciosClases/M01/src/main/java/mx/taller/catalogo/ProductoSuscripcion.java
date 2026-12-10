@@ -48,6 +48,10 @@ public class ProductoSuscripcion extends Producto {
      */
     @Override
     public BigDecimal precioFinal() {
-        throw new UnsupportedOperationException("Por implementar en la práctica guiada");
+        BigDecimal total = getPrecioBase().multiply(BigDecimal.valueOf(meses));
+        if (meses >= MESES_PARA_DESCUENTO) {
+            return total.multiply(FACTOR_CON_DESCUENTO);
+        }
+        return total;
     }
 }

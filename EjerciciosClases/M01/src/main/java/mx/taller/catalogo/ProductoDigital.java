@@ -9,7 +9,7 @@ import java.math.BigDecimal;
  * <p>Regla: <b>precio final</b> = precio base (no hay cargos extra).
  * Ejemplo: precio base 800 da precio final 800.
  *
- * <p>Por implementar en la demo: {@link #precioFinal()}.
+ * <p>El precio final corresponde al precio base.
  */
 public class ProductoDigital extends Producto {
 
@@ -36,6 +36,7 @@ public class ProductoDigital extends Producto {
      */
     @Override
     public BigDecimal precioFinal() {
-        throw new UnsupportedOperationException("Por implementar en la demo");
+        return getPrecioBase();
     }
+
 }

@@ -40,8 +40,8 @@ public class Catalogo {
      */
     public BigDecimal totalInventario() {
         return productos.stream()
-                        .map(Producto::precioFinal)
-                        .reduce(BigDecimal.ZERO, BigDecimal::add);
+                .map(Producto::precioFinal)
+                .reduce(BigDecimal.ZERO, BigDecimal::add);
     }
 
     /**
@@ -53,9 +53,10 @@ public class Catalogo {
      */
     public List<String> nombresEnviables() {
         return productos.stream()
-                        .filter(p -> p instanceof Enviable)
-                        .map(Producto::getNombre)
-                        .toList();
+                .filter(p -> p instanceof Enviable)
+                .map(Producto::getNombre)
+                .toList();
+        //throw new UnsupportedOperationException("Por implementar en la práctica autónoma");
     }
 
     /**
@@ -68,7 +69,8 @@ public class Catalogo {
      */
     public List<Producto> masCarosQue(BigDecimal limite) {
         return productos.stream()
-                        .filter(p -> p.precioFinal().compareTo(limite) > 0)
-                        .toList();
+               .filter(p -> p.precioFinal().compareTo(limite) > 0)
+               .toList();
+        //throw new UnsupportedOperationException("Por implementar en la práctica autónoma");
     }
 }

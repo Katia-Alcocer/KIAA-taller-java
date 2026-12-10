@@ -57,21 +57,16 @@ public abstract class Producto {
         return precioBase;
     }
 
-    /**
-     * Precio que se cobra por el producto. Cada subclase define su propia regla.
-     *
-     * @return el precio final del producto
-     */
-    public abstract BigDecimal precioFinal();
-
-    @Override 
-    public boolean equals(Object obj) {
-      if(obj instanceof Producto ) {
-          Producto other = (Producto) obj;
-          return sku.equals(other.sku);
-      }else {
-        return false;
-      }
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) {
+            return true;
+        }
+        if (!(o instanceof Producto)) {
+            return false;
+        }
+        Producto producto = (Producto) o;
+        return sku.equals(producto.sku);
     }
 
     @Override
@@ -81,8 +76,13 @@ public abstract class Producto {
 
     @Override
     public String toString() {
-        return "Producto sku='" + sku + "', nombre='" + nombre;
+        return "Producto{sku='" + sku + "', nombre='" + nombre + "'}";
     }
 
-
+    /**
+     * Precio que se cobra por el producto. Cada subclase define su propia regla.
+     *
+     * @return el precio final del producto
+     */
+    public abstract BigDecimal precioFinal();
 }
