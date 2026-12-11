@@ -1,0 +1,18 @@
+info:
+  name: Tarjetas - 06 Actualizar existente
+  type: http
+  seq: 20
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/cuentas/1"
+  body:
+    type: json
+    data: '{ "titular": "  " }'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,18 @@
+info:
+  name: Tarjetas - 05 Crear con límite cero
+  type: http
+  seq: 19
+
+http:
+  method: POST
+  url: "{{baseUrl}}/cuentas"
+  body:
+    type: json
+    data: '{ "titular": "", "saldoInicial": 50 }'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

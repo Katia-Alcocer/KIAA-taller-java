@@ -1,0 +1,21 @@
+info:
+  name: Tarjetas - 02 Crear válida
+  type: http
+  seq: 16
+
+http:
+  method: POST
+  url: "{{baseUrl}}/tarjetas"
+  headers:
+    - name: Location
+      value: ""
+  body:
+    type: json
+    data: '{ "titular": "Bea Ruiz", "saldoInicial": 0 }'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,15 @@
+info:
+  name: Tarjetas - 08 Eliminar existente
+  type: http
+  seq: 18
+
+http:
+  method: DELETE
+  url: "{{baseUrl}}/tarjetas/99"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
