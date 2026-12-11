@@ -1,8 +1,23 @@
 {
   "info": {
     "name": "cuentas-api",
-    "description": "Colección del taller Java Full Practice. Variable baseUrl = http://localhost:8081. Los ids dependen del orden: después de reiniciar la aplicación, envía las peticiones en orden, de la 01 a la 12.",
+    "description": "Colección del taller Java Full Practice. Variable baseUrl = http://localhost:8081. Los ids dependen del orden: después de reiniciar la aplicación, envía las peticiones en orden, de la 01 a la 14.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "basic",
+    "basic": [
+      {
+        "key": "username",
+        "value": "taller",
+        "type": "string"
+      },
+      {
+        "key": "password",
+        "value": "taller123",
+        "type": "string"
+      }
+    ]
   },
   "item": [
     {
@@ -12,12 +27,8 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/cuentas",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "cuentas"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["cuentas"]
         },
         "description": "Espera: 200 y un arreglo JSON (vacío al arrancar)"
       },
@@ -35,12 +46,8 @@
         ],
         "url": {
           "raw": "{{baseUrl}}/cuentas",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "cuentas"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["cuentas"]
         },
         "description": "Espera: 201, cabecera Location .../cuentas/1 y la cuenta en el cuerpo",
         "body": {
@@ -67,12 +74,8 @@
         ],
         "url": {
           "raw": "{{baseUrl}}/cuentas",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "cuentas"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["cuentas"]
         },
         "description": "Espera: 201 y Location .../cuentas/2",
         "body": {
@@ -99,12 +102,8 @@
         ],
         "url": {
           "raw": "{{baseUrl}}/cuentas",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "cuentas"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["cuentas"]
         },
         "description": "Espera: 400 y { \"codigo\": \"DATO_INVALIDO\", ... }",
         "body": {
@@ -126,13 +125,8 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/cuentas/1",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "cuentas",
-            "1"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["cuentas", "1"]
         },
         "description": "Espera: 200 y la cuenta 1"
       },
@@ -145,13 +139,8 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/cuentas/99",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "cuentas",
-            "99"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["cuentas", "99"]
         },
         "description": "Espera: 404 y { \"codigo\": \"NO_ENCONTRADO\", ... }"
       },
@@ -169,13 +158,8 @@
         ],
         "url": {
           "raw": "{{baseUrl}}/cuentas/1",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "cuentas",
-            "1"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["cuentas", "1"]
         },
         "description": "Espera: 200 y la cuenta con el titular nuevo",
         "body": {
@@ -202,13 +186,8 @@
         ],
         "url": {
           "raw": "{{baseUrl}}/cuentas/1",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "cuentas",
-            "1"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["cuentas", "1"]
         },
         "description": "Espera: 400 y { \"codigo\": \"DATO_INVALIDO\", ... }",
         "body": {
@@ -235,13 +214,8 @@
         ],
         "url": {
           "raw": "{{baseUrl}}/cuentas/99",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "cuentas",
-            "99"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["cuentas", "99"]
         },
         "description": "Espera: 404 y { \"codigo\": \"NO_ENCONTRADO\", ... }",
         "body": {
@@ -263,13 +237,8 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/cuentas/1",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "cuentas",
-            "1"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["cuentas", "1"]
         },
         "description": "Espera: 409 y { \"codigo\": \"CUENTA_CON_SALDO\", ... }"
       },
@@ -282,13 +251,8 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/cuentas/2",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "cuentas",
-            "2"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["cuentas", "2"]
         },
         "description": "Espera: 204, sin cuerpo"
       },
@@ -301,15 +265,70 @@
         "header": [],
         "url": {
           "raw": "{{baseUrl}}/cuentas/99",
-          "host": [
-            "{{baseUrl}}"
-          ],
-          "path": [
-            "cuentas",
-            "99"
-          ]
+          "host": ["{{baseUrl}}"],
+          "path": ["cuentas", "99"]
         },
         "description": "Espera: 404 y { \"codigo\": \"NO_ENCONTRADO\", ... }"
+      },
+      "response": []
+    },
+    {
+      "name": "13 Listar sin credenciales",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/cuentas",
+          "host": ["{{baseUrl}}"],
+          "path": ["cuentas"]
+        },
+        "description": "Espera: 401 y WWW-Authenticate: Basic"
+      },
+      "response": []
+    },
+    {
+      "name": "14 Abrir con contraseña incorrecta",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "username",
+              "value": "taller",
+              "type": "string"
+            },
+            {
+              "key": "password",
+              "value": "otra",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/cuentas",
+          "host": ["{{baseUrl}}"],
+          "path": ["cuentas"]
+        },
+        "description": "Espera: 401; no debe crear la cuenta",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titular\": \"Carla Díaz\",\n  \"saldoInicial\": 10\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
       },
       "response": []
     }
