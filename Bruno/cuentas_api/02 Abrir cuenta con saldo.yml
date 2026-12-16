@@ -6,6 +6,9 @@ info:
 http:
   method: POST
   url: "{{baseUrl}}/cuentas"
+  headers:
+    - name: Location
+      value: http://localhost:8081/cuentas/1
   body:
     type: json
     data: '{ "titular": "Ana López", "saldoInicial": 100.00 }'

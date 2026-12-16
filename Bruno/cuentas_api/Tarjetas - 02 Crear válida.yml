@@ -11,7 +11,12 @@ http:
       value: ""
   body:
     type: json
-    data: '{ "titular": "Bea Ruiz", "saldoInicial": 0 }'
+    data: |-
+      {
+        "numero": "4000123412341234",
+        "tipo": "CREDITO",
+        "limite": 2500.00
+      }
   auth: inherit
 
 settings:

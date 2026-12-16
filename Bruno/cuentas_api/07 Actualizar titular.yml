@@ -6,6 +6,9 @@ info:
 http:
   method: PUT
   url: "{{baseUrl}}/cuentas/1"
+  body:
+    type: json
+    data: '{ "titular": "Ana María López" }'
   auth: inherit
 
 settings:

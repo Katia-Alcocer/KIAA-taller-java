@@ -5,10 +5,14 @@ info:
 
 http:
   method: PUT
-  url: "{{baseUrl}}/cuentas/1"
+  url: "{{baseUrl}}/tarjetas/1"
   body:
     type: json
-    data: '{ "titular": "  " }'
+    data: |-
+      {
+        "tipo": "DEBITO",
+        "limite": 3500.50
+      }
   auth: inherit
 
 settings:

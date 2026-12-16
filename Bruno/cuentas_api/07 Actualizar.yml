@@ -1,0 +1,18 @@
+info:
+  name: 07 Actualizar
+  type: http
+  seq: 17
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/tarjetas/1"
+  body:
+    type: json
+    data: '{ "titular": "Ana María López" }'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

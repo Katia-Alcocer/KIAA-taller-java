@@ -5,10 +5,15 @@ info:
 
 http:
   method: POST
-  url: "{{baseUrl}}/cuentas"
+  url: "{{baseUrl}}/tarjetas"
   body:
     type: json
-    data: '{ "titular": "", "saldoInicial": 50 }'
+    data: |-
+      {
+        "numero": "4000123412345678",
+        "tipo": "CREDITO",
+        "limite": 0
+      }
   auth: inherit
 
 settings:
